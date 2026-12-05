@@ -1,10 +1,1 @@
-=======================================================
-CLOUD ANDROID - DucThang x TrueHieu Edition
-=======================================================
-URL       : https://fighters-plans-journals-recruiting.trycloudflare.com/vnc.html?autoconnect=true&resize=scale
-Device    : Pixel 6 (Android 14, x86_64)
-Config    : 4GB RAM / 4 cores / KVM / SwiftShader
-ADB       : docker exec android adb ...
-Host      : trycloudflare
-Created   : 2026-12-05 02:34:05 UTC
-=======================================================
+TUNNEL_FAILED: no trycloudflare URL after 5 minutes
